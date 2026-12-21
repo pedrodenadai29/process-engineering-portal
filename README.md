@@ -6,6 +6,14 @@
 
 Portfolio portal combining a public project catalog, generic engineering structure and responsibilities, conceptual process flows, a synthetic MES demonstration and a local reference assistant.
 
+## How can I explore process engineering?
+
+1. Use the directory to identify each project’s purpose and review team responsibilities. Follow the conceptual SAP flow to understand the sequence of activities.
+2. In the demo MES, select a site, explore inventory and compare the filtered map with the exported workbook.
+3. The local assistant supports reference queries. Synthetic sites and inventory let visitors explore the portal without corporate access.
+
+**Explore the code** · [index.html](index.html)
+
 ## Features
 
 - Public project directory and generic organization/process concepts.
@@ -41,4 +49,4 @@ Public MES records and organizational examples are synthetic. Operational data, 
 
 [Project context](PROJECT_CONTEXT.md) · [Baseline manifest](BASELINE_MANIFEST.md) · [Data and assets](docs/DATA_AND_ASSETS.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
-The original Portuguese documentation is preserved in [README.pt-BR.md](README.pt-BR.md), including additional configuration details and limitations.
+For configuration details and limitations in Portuguese, see [README.pt-BR.md](README.pt-BR.md).
