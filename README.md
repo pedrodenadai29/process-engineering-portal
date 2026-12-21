@@ -1,16 +1,38 @@
 # Process Engineering Portal
 
+![JavaScript](https://img.shields.io/badge/JavaScript-16324F?style=flat-square) ![Python](https://img.shields.io/badge/Python-096B66?style=flat-square) ![MapLibre](https://img.shields.io/badge/MapLibre-365B89?style=flat-square) ![XLSX](https://img.shields.io/badge/XLSX-635084?style=flat-square)
+
 [Português (Brasil)](README.pt-BR.md) · [Automated checks](https://github.com/pedrodenadai29/process-engineering-portal/actions) · [Visual portfolio](https://github.com/pedrodenadai29/pedrodenadai29/blob/main/docs/portfolio-previews.md)
 
 ## Overview
 
 Portfolio portal combining a public project catalog, generic engineering structure and responsibilities, conceptual process flows, a synthetic MES demonstration and a local reference assistant.
 
+## Worked example
+
+The portal serves both newcomers learning engineering responsibilities and analysts exploring a manufacturing flow with sample data.
+
+| Scenario | How to read it |
+| --- | --- |
+| Understand a responsibility | Review the organization and trace the conceptual process flow. |
+| Investigate inventory by site | Select a fictional MES site and compare the map with the filtered export. |
+
 ## How can I explore process engineering?
 
 1. Use the directory to identify each project’s purpose and review team responsibilities. Follow the conceptual SAP flow to understand the sequence of activities.
 2. In the demo MES, select a site, explore inventory and compare the filtered map with the exported workbook.
 3. The local assistant supports reference queries. Synthetic sites and inventory let visitors explore the portal without corporate access.
+
+## Workflow
+
+```mermaid
+flowchart TD
+    A["Portal"] --> B["Projects"]
+    A --> C["Processes"]
+    A --> D["Demo MES"]
+    D --> E["Map"]
+    D --> F["Export"]
+```
 
 **Explore the code** · [index.html](index.html)
 
@@ -48,5 +70,3 @@ Public MES records and organizational examples are synthetic. Operational data, 
 ## Project documentation
 
 [Project context](PROJECT_CONTEXT.md) · [Baseline manifest](BASELINE_MANIFEST.md) · [Data and assets](docs/DATA_AND_ASSETS.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
-
-For configuration details and limitations in Portuguese, see [README.pt-BR.md](README.pt-BR.md).
