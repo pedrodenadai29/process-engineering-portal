@@ -1,18 +1,44 @@
 # Portal da Engenharia de Processos
 
+![JavaScript](https://img.shields.io/badge/JavaScript-16324F?style=flat-square) ![Python](https://img.shields.io/badge/Python-096B66?style=flat-square) ![MapLibre](https://img.shields.io/badge/MapLibre-365B89?style=flat-square) ![XLSX](https://img.shields.io/badge/XLSX-635084?style=flat-square)
+
 **Demonstração:** Portal local com demonstração de MES e registros sintéticos.
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/process-engineering-portal/actions)
+[English](README.md) · [GitHub Actions](https://github.com/pedrodenadai29/process-engineering-portal/actions)
 
 ## Visão geral
 
 Portal de portfólio que reúne exemplos de sistemas, estrutura de engenharia, responsabilidades, fluxo de processo, uma demonstração de MES e um assistente de consulta local.
+
+## Exemplo ilustrativo
+
+O portal atende tanto quem quer conhecer as responsabilidades da engenharia quanto quem precisa explorar um fluxo industrial com dados de exemplo.
+
+| Situação | Como interpretar |
+| --- | --- |
+| Conhecer uma atividade | Consulte a estrutura da área e acompanhe o fluxo conceitual do processo. |
+| Investigar estoque por unidade | Selecione uma unidade fictícia no MES e compare o mapa com a exportação filtrada. |
+
+## Demonstração visual
+
+![Prévia de Portal da Engenharia de Processos](https://raw.githubusercontent.com/pedrodenadai29/pedrodenadai29/f6f7206f326c75eed7453d5fefc416accbfad204/docs/previews/portal-engenharia.jpg)
 
 ## Como explorar a engenharia de processos?
 
 1. Consulte o diretório para identificar o objetivo de cada projeto e a área responsável. Use o fluxo conceitual do SAP para entender a sequência das atividades.
 2. No MES de demonstração, selecione uma unidade, explore os dados de estoque e compare os resultados filtrados no mapa e na planilha exportada.
 3. O assistente local serve de apoio à consulta. As unidades e os dados do MES são fictícios e permitem explorar o portal sem acesso corporativo.
+
+## Fluxo de trabalho
+
+```mermaid
+flowchart TD
+    A["Portal"] --> B["Projetos"]
+    A --> C["Fluxos"]
+    A --> D["MES simulado"]
+    D --> E["Mapa"]
+    D --> F["Exportação"]
+```
 
 **Para explorar o código** · [index.html](index.html)
 
