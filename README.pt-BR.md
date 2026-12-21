@@ -8,6 +8,14 @@
 
 Portal de portfólio que reúne exemplos de sistemas, estrutura de engenharia, responsabilidades, fluxo de processo, uma demonstração de MES e um assistente de consulta local.
 
+## Como explorar a engenharia de processos?
+
+1. Consulte o diretório para identificar o objetivo de cada projeto e a área responsável. Use o fluxo conceitual do SAP para entender a sequência das atividades.
+2. No MES de demonstração, selecione uma unidade, explore os dados de estoque e compare os resultados filtrados no mapa e na planilha exportada.
+3. O assistente local serve de apoio à consulta. As unidades e os dados do MES são fictícios e permitem explorar o portal sem acesso corporativo.
+
+**Para explorar o código** · [index.html](index.html)
+
 ## Módulos
 
 - Catálogo de projetos públicos com links para seus repositórios.
